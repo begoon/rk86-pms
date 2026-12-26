@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "rk86-pms",
+      "devDependencies": {
+        "asm8080": "^1.0.35",
+      },
+    },
+  },
+  "packages": {
+    "asm8080": ["asm8080@1.0.35", "", { "bin": { "asm8080": "bin/asm8.js" } }, "sha512-49qrlE0pVVDSWupaF8Rwgh47o8LBIGoFZiXs38IkmDstoHsIi5DYAEkrOdan8XZHueHSjFJIpOMWDhlqoPzeog=="],
+  }
+}

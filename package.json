@@ -1,0 +1,8 @@
+{
+  "name": "rk86-pms",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "asm8080": "^1.0.35"
+  }
+}
